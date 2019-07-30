@@ -39,3 +39,9 @@ void orderUpdate(List<Product> products,
                  int orderId,
                  final BuzCartCallback<OrderUpdateResponse> cb)
 ```
+```java
+void orderClose(final BuzCartCallback<BaseResponse> cb)
+```
+```java
+void orderRefresh(final BuzCartCallback<OrderUpdateResponse> cb)
+```
