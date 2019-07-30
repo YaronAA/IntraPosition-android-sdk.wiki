@@ -11,7 +11,8 @@ void register(String tagId,
               final BuzCartCallback<UserRegisterResponse> cb)
 ```
 
-***Description:*** This function registers the user with Intraposition and *must be used first* to enable all 
+***Description:*** This function registers the user with Intraposition Picking API.
+ *Must be used first* to enable all 
 other api functions
 
  input param | meaning
