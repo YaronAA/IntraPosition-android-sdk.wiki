@@ -13,7 +13,7 @@ void register(String tagId,
 
 ***Description:*** This function registers the user with Intraposition Picking API.
  *Must be used first* to enable all 
-other api functions
+other api functions (you will get "unauthorized" response if you don't). 
 
  input param | meaning
 ------------ | -------------
