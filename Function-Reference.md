@@ -58,6 +58,17 @@ void registerPdt(String tagId,
                  String password ,
                  final BuzCartCallback<PdtUserRegisterResponse> cb)
 ```
+***Description:*** This function registers the user with Intraposition Product Directory API.
+ *Must be used first* to enable all 
+other API functions (you will get "unauthorized" response if you don't). 
+
+ input param | meaning
+------------ | -------------
+tagId | the tag Id e.g. buzcart-T78
+username | user name supplied by intraposition
+password | password supplied by intraposition
+cb  | a callback function
+
 ```java
 void pdtUpdateProduct(String productId, 
                       String operationType,
