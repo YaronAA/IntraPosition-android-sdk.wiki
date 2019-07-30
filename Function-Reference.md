@@ -45,3 +45,12 @@ void orderClose(final BuzCartCallback<BaseResponse> cb)
 ```java
 void orderRefresh(final BuzCartCallback<OrderUpdateResponse> cb)
 ```
+
+## Product Directory API functions
+
+```java
+void registerPdt(String tagId, 
+                 String userName, 
+                 String password ,
+                 final BuzCartCallback<PdtUserRegisterResponse> cb)
+```
