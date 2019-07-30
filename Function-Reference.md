@@ -23,3 +23,19 @@ cb  | a callback function
 void unregister(final BuzCartCallback<BaseResponse> cb)
 ```
 ***Description:*** unregisters a user with Intraposition
+```java
+void updateTriggers(Triggers triggers, final BuzCartCallback<BaseResponse> cb)
+```
+```java
+void triggerAck(String triggerId, final BuzCartCallback<BaseResponse> cb)
+```
+```java
+void productUpdate(String upc, 
+                   String status,
+                   final BuzCartCallback<OrderUpdateResponse> cb)
+```
+```java
+void orderUpdate(List<Product> products, 
+                 int orderId,
+                 final BuzCartCallback<OrderUpdateResponse> cb)
+```
