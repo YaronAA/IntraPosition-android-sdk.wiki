@@ -56,7 +56,11 @@ void registerPdt(String tagId,
 ```
 ```java
 void pdtUpdateProduct(String productId, 
-                      String operationType, 
+                      String operationType,
+                      String policy, 
                       String freeText,
                       final BuzCartCallback<PdtProductUpdateResponse> cb)
+```
+```java
+void pdtGetTagStatus(final BuzCartCallback<PdtTagStatusResponse> cb)
 ```
