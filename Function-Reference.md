@@ -54,3 +54,9 @@ void registerPdt(String tagId,
                  String password ,
                  final BuzCartCallback<PdtUserRegisterResponse> cb)
 ```
+```java
+void pdtUpdateProduct(String productId, 
+                      String operationType, 
+                      String freeText,
+                      final BuzCartCallback<PdtProductUpdateResponse> cb)
+```
