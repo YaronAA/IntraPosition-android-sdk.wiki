@@ -1,5 +1,7 @@
 # Initialization
 
+### step 1.
+
 Init the sdk once when you start your activity (for example in the onCreate function) like this;
 
 ```java
@@ -7,4 +9,8 @@ Init the sdk once when you start your activity (for example in the onCreate func
 ```
 
 as url use the url supplied by Intraposition.
-Once intialized you can use BuzCartSdk anywhere in your code. 
+
+### step 2.
+
+depending on the API functions you will need you should first register with the API before <br>1. you 
+can use the reset of the functions.
