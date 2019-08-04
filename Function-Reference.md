@@ -89,7 +89,7 @@ username | user name supplied by intraposition
 password | password supplied by intraposition
 cb  | a BuzCartCallback<<PdtUserRegisterResponse>> function
 
-**PdtUserRegisterResponse** is an object representing a parsed registration response. 
+**PdtUserRegisterResponse** is a class representing a parsed registration response. 
 It has the following fields together with getters and setters:
    
    tagStatus (String)
@@ -117,7 +117,7 @@ policy | relevant only to operationType="delete". Policy defines which appearanc
 freeText | Optional, **must** be a Json stringified object
 cb  | a BuzCartCallbac<<PdtProductUpdateResponse>> function
 
-**PdtProductUpdateResponse** is an object representing a parsed pdtProductUpdateResponse:
+**PdtProductUpdateResponse** is class representing a parsed pdtProductUpdateResponse:
 
    desc (String)
 
