@@ -113,7 +113,7 @@ void pdtUpdateProduct(String productId,
 ------------ | -------------
 productId | product ID (usually upc)
 operationType | can be either "add" to add a product or "delete" to delete a product from the product directory
-policy | relevant only to operationType="delete". Policy defines which appearances of the products to delete. Options are: "all" , "close", "closest". If no policy is given it is set to "closest". 
+policy | relevant only to operationType="delete". Policy defines which appearances of the products to delete. Options are: "all" , "closest". If no policy is given it is set to "closest". 
 freeText | Optional, **must** be a Json stringified object
 cb  | a BuzCartCallbac<<PdtProductUpdateResponse>> function
 
