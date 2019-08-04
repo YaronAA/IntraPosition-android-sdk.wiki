@@ -82,6 +82,8 @@ void pdtUpdateProduct(String productId,
                       String freeText,
                       final BuzCartCallback<PdtProductUpdateResponse> cb)
 ```
+***Description:*** This function is used for updating (either add or delete) a product in the product directory.  
+
  input param | meaning
 ------------ | -------------
 productId | product ID (usually upc)
@@ -90,7 +92,7 @@ policy | relevant only to operationType="delete". Policy defines which appearanc
 freeText | Optional, **must** be a Json stringified object
 cb  | a BuzCartCallback function
 
-BuzCartCallback is a template interface:
+**BuzCartCallback** is a template interface:
 
 ```java
 public interface BuzCartCallback<T> {
@@ -101,7 +103,7 @@ public interface BuzCartCallback<T> {
 
 }
 ```
-PdtUserRegisterResponse is an object representing a parsed registration response. 
+**PdtUserRegisterResponse** is an object representing a parsed registration response. 
 It has the following fields together with getters and setters:
 
    success (boolean) 
@@ -112,7 +114,7 @@ It has the following fields together with getters and setters:
 
    storeId (String)
 
-PdtProductUpdateResponse is an object representing a parsed pdtProductUpdateResponse:
+**PdtProductUpdateResponse** is an object representing a parsed pdtProductUpdateResponse:
 
    success (boolean) 
 
