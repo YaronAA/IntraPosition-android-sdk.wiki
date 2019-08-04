@@ -55,8 +55,22 @@ void orderClose(final BuzCartCallback<BaseResponse> cb)
 ```java
 void orderRefresh(final BuzCartCallback<OrderUpdateResponse> cb)
 ```
-
 ## Product Directory API functions
+
+**Interfaces**
+
+**BuzCartCallback** is a template interface:
+
+```java
+public interface BuzCartCallback<T> {
+
+    void onResponse(T response);
+
+    void onFailure(String response);
+
+}
+```
+**Functions**
 
 ```java
 void registerPdt(String tagId, 
@@ -75,6 +89,18 @@ username | user name supplied by intraposition
 password | password supplied by intraposition
 cb  | a BuzCartCallback function
 
+**PdtUserRegisterResponse** is an object representing a parsed registration response. 
+It has the following fields together with getters and setters:
+
+   success (boolean) 
+
+   message (String) 
+   
+   tagStatus (String)
+
+   storeId (String)
+
+
 ```java
 void pdtUpdateProduct(String productId, 
                       String operationType,
@@ -91,28 +117,6 @@ operationType | can be either "add" to add a product or "delete" to delete a pro
 policy | relevant only to operationType="delete". Policy defines which appearances of the products to delete. Options are: "all" , "close", "closest". If no policy is given it is set to "closest". 
 freeText | Optional, **must** be a Json stringified object
 cb  | a BuzCartCallback function
-
-**BuzCartCallback** is a template interface:
-
-```java
-public interface BuzCartCallback<T> {
-
-    void onResponse(T response);
-
-    void onFailure(String response);
-
-}
-```
-**PdtUserRegisterResponse** is an object representing a parsed registration response. 
-It has the following fields together with getters and setters:
-
-   success (boolean) 
-
-   message (String) 
-   
-   tagStatus (String)
-
-   storeId (String)
 
 **PdtProductUpdateResponse** is an object representing a parsed pdtProductUpdateResponse:
 
