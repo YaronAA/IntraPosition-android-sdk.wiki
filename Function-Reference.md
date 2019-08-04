@@ -87,7 +87,7 @@ other API functions (you will get "unauthorized" response if you don't).
 tagId | the tag Id e.g. buzcart-T78
 username | user name supplied by intraposition
 password | password supplied by intraposition
-cb  | a BuzCartCallbackk<PdtUserRegisterResponse> function
+cb  | a BuzCartCallbackPdtUserRegisterResponse> function
 
 **PdtUserRegisterResponse** is an object representing a parsed registration response. 
 It has the following fields together with getters and setters:
@@ -115,7 +115,7 @@ productId | product ID (usually upc)
 operationType | can be either "add" to add a product or "delete" to delete a product from the product directory
 policy | relevant only to operationType="delete". Policy defines which appearances of the products to delete. Options are: "all" , "close", "closest". If no policy is given it is set to "closest". 
 freeText | Optional, **must** be a Json stringified object
-cb  | a BuzCartCallback<PdtProductUpdateResponse> function
+cb  | a BuzCartCallbac<PdtProductUpdateResponse> function
 
 **PdtProductUpdateResponse** is an object representing a parsed pdtProductUpdateResponse:
 
