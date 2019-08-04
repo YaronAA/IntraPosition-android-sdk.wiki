@@ -73,7 +73,7 @@ other API functions (you will get "unauthorized" response if you don't).
 tagId | the tag Id e.g. buzcart-T78
 username | user name supplied by intraposition
 password | password supplied by intraposition
-cb  | a callback function
+cb  | a BuzCartCallback function
 
 ```java
 void pdtUpdateProduct(String productId, 
@@ -101,3 +101,21 @@ public interface BuzCartCallback<T> {
 
 }
 ```
+PdtUserRegisterResponse is an object representing a parsed registration response. 
+It has the following fields:
+
+   success (boolean) 
+
+   message (String) 
+   
+   tagStatus (String)
+
+   storeId (String)
+
+
+  
+
+
+
+
+
