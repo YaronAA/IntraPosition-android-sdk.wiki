@@ -102,7 +102,7 @@ public interface BuzCartCallback<T> {
 }
 ```
 PdtUserRegisterResponse is an object representing a parsed registration response. 
-It has the following fields:
+It has the following fields together with getters and setters:
 
    success (boolean) 
 
@@ -112,7 +112,15 @@ It has the following fields:
 
    storeId (String)
 
+PdtProductUpdateResponse is an object representing a parsed pdtProductUpdateResponse:
 
+   success (boolean) 
+
+   message (String) 
+
+   desc (String)
+
+   tagStatus (String)
   
 
 
