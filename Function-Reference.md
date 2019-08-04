@@ -23,7 +23,7 @@ other api functions (you will get "unauthorized" response if you don't).
 
  input param | meaning
 ------------ | -------------
-tagId | the tag Id e.g. buzcart-T78
+tagId | the tag Id e.g. buzcart-T001
 username | user name supplied by intraposition
 password | password supplied by intraposition
 apiid  | supplied by intraposition
@@ -84,7 +84,7 @@ other API functions (you will get "unauthorized" response if you don't).
 
  input param | meaning
 ------------ | -------------
-tagId | the tag Id e.g. buzcart-T78
+tagId | the tag Id e.g. buzcart-T001
 username | user name supplied by intraposition
 password | password supplied by intraposition
 cb  | a BuzCartCallback<<PdtUserRegisterResponse>> function
