@@ -82,6 +82,10 @@ void pdtUpdateProduct(String productId,
                       String freeText,
                       final BuzCartCallback<PdtProductUpdateResponse> cb)
 ```
-```java
-void pdtGetTagStatus(final BuzCartCallback<PdtTagStatusResponse> cb)
-```
+ input param | meaning
+------------ | -------------
+productId | product ID (usually upc)
+operationType | can be either "add" to add a product or "delete" to delete a product from the product directory
+policy | relevant only to operationType="delete". Policy defines which appearances of the products to delete.
+options are: "all" , "close", "closest". If no policy is given it is set to "closest". 
+cb  | a callback function
