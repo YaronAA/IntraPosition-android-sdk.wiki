@@ -12,5 +12,5 @@ as url use the url supplied by Intraposition.
 
 ### step 2.
 
-Depending on the API functions you should first register with the API before <br> you 
+Depending on the API you should first register with the appropriate register function before <br> you 
 can use the rest of the functions.
