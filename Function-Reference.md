@@ -113,7 +113,7 @@ void pdtUpdateProduct(String productId,
 ------------ | -------------
 productId | product ID (usually upc)
 operationType | can be either "add" to add a product or "delete" to delete a product from the product directory
-policy | relevant only to operationType="delete". Policy defines which appearances of the products to delete. Options are: "all" , "closest". If no policy is given it is set to "closest". 
+policy | relevant only to operationType="delete".<br>Policy defines which appearances of the products to delete. Options are:<br>"all" - remove all locations of the given productId<br>"closest" (default) - remove the closest location (if distance < 2m) of the given productId<br>"delink" - remove the location which was linked with the given labelId (assuming such labelId was added using "freeText" field). This policy ignores current tag location.
 freeText | Optional, **must** be a Json stringified object
 cb  | a BuzCartCallbac<<PdtProductUpdateResponse>> function
 
