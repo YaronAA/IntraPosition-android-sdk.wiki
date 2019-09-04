@@ -77,6 +77,12 @@ cb | a callback function returning a BaseResponse object
 ```java
 void updateTriggers(Triggers triggers, final BuzCartCallback<BaseResponse> cb)
 ```
+**Description:** Updates (adds/removes/change) triggers for banners
+
+input param | meaning
+------------ | -------------
+cb | a callback function returning a BaseResponse object
+
 ```java
 void triggerAck(String triggerId, final BuzCartCallback<BaseResponse> cb)
 ```
