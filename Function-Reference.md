@@ -10,6 +10,14 @@ void init(Context context, String baseUrl)
 ## Response Objects
 
 *BaseResponse*
+```java
+public class BaseResponse {
+
+    private boolean success;
+
+    private String message;
+}
+```
 
 
 ## Picking API functions
