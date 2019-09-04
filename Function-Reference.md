@@ -162,6 +162,7 @@ void orderUpdate(List<Product> products,
                  final BuzCartCallback<OrderUpdateResponse> cb)
 ```
 **Description:** updates the order with a new product list.  When an order is received for picking in the picking app, Buzcart computes an optimal, most efficient route to pick all products and returns a sorted list of products. 
+
 Note: BuzCart supports batch-picking, i.e. multiple orders picking in a single journey. In such case, the returned route will refer to a unified list of products, in which each product will appear only once.
 
 input param | meaning
