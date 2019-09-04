@@ -25,7 +25,12 @@ public class UserRegisterResponse extends BaseResponse {
 }
 ```
 *OrderUpdateResponse*
+```java
+public class OrderUpdateResponse extends BaseResponse {
 
+    private SortedProducts sortedProducts;
+}
+```
 
 ## Picking API functions
 ```java
