@@ -99,6 +99,14 @@ void productUpdate(String upc,
                    String status,
                    final BuzCartCallback<OrderUpdateResponse> cb)
 ```
+**Description:** updates the product status
+
+input param | meaning
+------------ | -------------
+upc | String , product upc code
+status | String, product status e.g. "taken" 
+cb | a callback function returning a OrderUpdateResponse object
+
 ```java
 void orderUpdate(List<Product> products, 
                  int orderId,
