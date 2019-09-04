@@ -121,6 +121,15 @@ orderid | int, order serial number
 cb | a callback function returning a OrderUpdateResponse object
 
 ```java
+void orderRefresh(final BuzCartCallback<OrderUpdateResponse> cb)
+```
+***Description:*** request for order's products new route
+
+input param | meaning
+------------ | -------------
+cb | a callback function returning a OrderUpdateResponse object
+
+```java
 void orderClose(final BuzCartCallback<BaseResponse> cb)
 ```
 ***Description:*** notifies the server that the order is closed
@@ -129,9 +138,6 @@ input param | meaning
 ------------ | -------------
 cb | a callback function returning a BaseResponse object
 
-```java
-void orderRefresh(final BuzCartCallback<OrderUpdateResponse> cb)
-```
 ## Product Directory API functions
 
 **Interfaces**
