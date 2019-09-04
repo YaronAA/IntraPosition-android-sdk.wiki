@@ -147,7 +147,8 @@ void productUpdate(String upc,
                    String status,
                    final BuzCartCallback<OrderUpdateResponse> cb)
 ```
-**Description:** updates the product status
+**Description:** updates the product status . 
+Note: On batch picking - "product update" should be called only after last product was picked (since Map View will mark this item as "taken").
 
 input param | meaning
 ------------ | -------------
