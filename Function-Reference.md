@@ -24,6 +24,8 @@ public class UserRegisterResponse extends BaseResponse {
     private String url;
 }
 ```
+*OrderUpdateResponse*
+
 
 ## Picking API functions
 ```java
