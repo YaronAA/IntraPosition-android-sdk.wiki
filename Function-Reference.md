@@ -135,7 +135,7 @@ cb | a callback function returning a BaseResponse object
 ```java
 void triggerAck(String triggerId, final BuzCartCallback<BaseResponse> cb)
 ```
-**Description:** Updates the server that a banner was shown
+**Description:** Acknowledging trigger activation in order to update the time and number of activations as defined in triggers metadata.
 
 input param | meaning
 ------------ | -------------
