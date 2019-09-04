@@ -42,6 +42,20 @@ public class TriggerMetadata {
     private int timeFromStart;
 }
 ```
+*Product*
+```java
+public class Product {
+
+    private String upc;
+
+    private int  priority;
+
+    private String status;
+
+    private double [] orientation;
+}
+```
+
 
 ## Response Objects
 
