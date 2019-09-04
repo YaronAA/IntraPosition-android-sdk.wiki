@@ -31,6 +31,17 @@ public class Trigger {
     private TriggerMetadata triggerMetadata;
 }
 ```
+*TriggerMetaData*
+```java
+public class TriggerMetadata {
+
+    private int maxActs;
+
+    private int timeBetweenActs;
+
+    private int timeFromStart;
+}
+```
 
 ## Response Objects
 
