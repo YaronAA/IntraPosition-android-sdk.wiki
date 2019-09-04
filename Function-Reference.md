@@ -87,6 +87,13 @@ cb | a callback function returning a BaseResponse object
 ```java
 void triggerAck(String triggerId, final BuzCartCallback<BaseResponse> cb)
 ```
+**Description:** Updates the server that a banner was shown
+
+input param | meaning
+------------ | -------------
+triggerId | String (e.g. "124")
+cb | a callback function returning a BaseResponse object
+
 ```java
 void productUpdate(String upc, 
                    String status,
