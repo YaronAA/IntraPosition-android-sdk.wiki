@@ -102,7 +102,7 @@ void register(String tagId,
               final BuzCartCallback<UserRegisterResponse> cb)
 ```
 
-***Description:*** This function registers the user with IntraPosition Picking API.
+**Description:** This function registers the user with IntraPosition Picking API.
  *Must be used first* to enable all 
 other api functions (you will get "unauthorized" response if you don't). 
 
@@ -117,7 +117,7 @@ cb  | a callback function returning UserRegisterResponse object
 ```java
 void unregister(final BuzCartCallback<BaseResponse> cb)
 ```
-***Description:*** unregisters a user with IntraPosition
+**Description:** unregisters a user with IntraPosition
  
 input param | meaning
 ------------ | -------------
@@ -183,7 +183,7 @@ cb | a callback function returning a OrderUpdateResponse object
 ```java
 void orderClose(final BuzCartCallback<BaseResponse> cb)
 ```
-***Description:*** notifies the server that the order is closed
+**Description:** notifies the server that the order is closed
 
 input param | meaning
 ------------ | -------------
