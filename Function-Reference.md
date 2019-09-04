@@ -19,10 +19,11 @@ public class BaseResponse {
 }
 ```
 *UserRegisterResponse*
+```java
 public class UserRegisterResponse extends BaseResponse {
     private String url;
 }
-
+```
 
 ## Picking API functions
 ```java
