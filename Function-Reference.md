@@ -21,6 +21,7 @@ public class TagLocation {
 ```
 
 *Trigger*
+
 A trigger is defined as a set of locations (points) and distances from these points. Once a user hits a trigger, an event is activated and the application is notified. A location can be defined explicitly, i.e. a specific coordinate in store, or as a product, by specifying its UPC, so that when a shopper is in required proximity from the product, the event is reported. 
 ```java
 public class Trigger {
