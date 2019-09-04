@@ -81,6 +81,7 @@ void updateTriggers(Triggers triggers, final BuzCartCallback<BaseResponse> cb)
 
 input param | meaning
 ------------ | -------------
+triggers | a Triggers object (see data models)
 cb | a callback function returning a BaseResponse object
 
 ```java
