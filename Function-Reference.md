@@ -55,6 +55,15 @@ public class Product {
     private double [] orientation;
 }
 ```
+*SortedProducts*
+```java
+public class SortedProducts {
+
+    private List<Product> products;
+
+    private List<String> unknownLocationProducts;
+}
+```
 
 
 ## Response Objects
