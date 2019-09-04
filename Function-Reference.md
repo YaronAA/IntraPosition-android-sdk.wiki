@@ -174,7 +174,7 @@ cb | a callback function returning a OrderUpdateResponse object
 ```java
 void orderRefresh(final BuzCartCallback<OrderUpdateResponse> cb)
 ```
-***Description:*** request for order's products new route
+***Description:***  The shopper can always refresh the route. If for some reason, the shopper didn't follow the suggested route, once refresh button is hit, route is updated based on the current shopper location and the remaining products to be picked.
 
 input param | meaning
 ------------ | -------------
