@@ -1,5 +1,5 @@
 # Function Reference
-The SDK contains functions corresponding to two different APIs: the picking API and the Product Directory API.
+The BuzCart by IntraPosition SDK contains functions corresponding to two different APIs: the picking API and the Product Directory API.
 It is important to note that in order to use the functions of each api one has to register first, either with 
 register (for Picking API) or registerPdt (for Product Directory API). 
 # SDK intialization
