@@ -18,6 +18,7 @@ public class BaseResponse {
     private String message;
 }
 ```
+*UserRegisterResponse*
 
 
 ## Picking API functions
