@@ -8,7 +8,17 @@ void init(Context context, String baseUrl)
 ```
 ***Description:*** Intializes the sdk. 
 ## Data Models
+*Trigger*
+```java
+public class Trigger {
 
+    private String triggerId;
+
+    private TagLocation[] locations;
+
+    private TriggerMetadata triggerMetadata;
+}
+```
 
 ## Response Objects
 
