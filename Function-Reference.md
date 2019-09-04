@@ -8,6 +8,18 @@ void init(Context context, String baseUrl)
 ```
 ***Description:*** Intializes the sdk. 
 ## Data Models
+*TagLocation*
+```java
+public class TagLocation {
+
+    private String upc;
+
+    private double distance;
+
+    private double[] point;
+}
+```
+
 *Trigger*
 ```java
 public class Trigger {
