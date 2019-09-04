@@ -69,6 +69,9 @@ cb  | a callback function returning UserRegisterResponse object
 ```java
 void unregister(final BuzCartCallback<BaseResponse> cb)
 ```
+ input param | meaning
+------------ | -------------
+
 ***Description:*** unregisters a user with Intraposition
 ```java
 void updateTriggers(Triggers triggers, final BuzCartCallback<BaseResponse> cb)
