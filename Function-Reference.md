@@ -27,7 +27,7 @@ tagId | the tag Id e.g. buzcart-T001
 username | user name supplied by intraposition
 password | password supplied by intraposition
 apiid  | supplied by intraposition
-cb  | a callback function
+cb  | a callback function returning UserRegisterResponse object 
 
 ```java
 void unregister(final BuzCartCallback<BaseResponse> cb)
