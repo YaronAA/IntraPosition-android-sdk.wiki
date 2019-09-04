@@ -112,6 +112,14 @@ void orderUpdate(List<Product> products,
                  int orderId,
                  final BuzCartCallback<OrderUpdateResponse> cb)
 ```
+**Description:** updates the order with a new product list
+
+input param | meaning
+------------ | -------------
+products | List<Product> , a list of Product objects
+orderid | int, order serial number 
+cb | a callback function returning a OrderUpdateResponse object
+
 ```java
 void orderClose(final BuzCartCallback<BaseResponse> cb)
 ```
