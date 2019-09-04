@@ -148,7 +148,7 @@ void productUpdate(String upc,
                    final BuzCartCallback<OrderUpdateResponse> cb)
 ```
 **Description:** updates the product status . 
-Note: On batch picking - productUpdate should be called only after last product was picked (since Map View will mark this item as "taken").
+Note: On batch picking, in case a product appears in more than one order (e.g. can of coke appears in 2 orders which are batched together), productUpdate should be called only after last item of that product was picked (since Map View will mark this item as "taken").
 
 input param | meaning
 ------------ | -------------
