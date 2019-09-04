@@ -9,6 +9,8 @@ void init(Context context, String baseUrl)
 ***Description:*** Intializes the sdk. 
 ## Response Objects
 
+*BaseResponse
+
 
 ## Picking API functions
 ```java
