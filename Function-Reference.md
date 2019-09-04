@@ -1,6 +1,6 @@
 # Function Reference
 The SDK contains functions corresponding to two different APIs: the picking API and the Product Directory API.
-It is important to note that in order to use the functions of each api one has to register first. either with 
+It is important to note that in order to use the functions of each api one has to register first, either with 
 register (for Picking API) or registerPdt (for Product Directory API). 
 # SDK intialization
 ```java
@@ -100,22 +100,22 @@ void register(String tagId,
               final BuzCartCallback<UserRegisterResponse> cb)
 ```
 
-***Description:*** This function registers the user with Intraposition Picking API.
+***Description:*** This function registers the user with IntraPosition Picking API.
  *Must be used first* to enable all 
 other api functions (you will get "unauthorized" response if you don't). 
 
  input param | meaning
 ------------ | -------------
 tagId | the tag Id e.g. buzcart-T001
-username | user name supplied by intraposition
-password | password supplied by intraposition
-apiid  | supplied by intraposition
+username | user name supplied by intraPosition
+password | password supplied by intraPosition
+apiid  | supplied by intraPosition
 cb  | a callback function returning UserRegisterResponse object 
 
 ```java
 void unregister(final BuzCartCallback<BaseResponse> cb)
 ```
-***Description:*** unregisters a user with Intraposition
+***Description:*** unregisters a user with IntraPosition
  
 input param | meaning
 ------------ | -------------
@@ -207,15 +207,15 @@ void registerPdt(String tagId,
                  String password ,
                  final BuzCartCallback<PdtUserRegisterResponse> cb)
 ```
-***Description:*** This function registers the user with Intraposition Product Directory API.
+***Description:*** This function registers the user with IntraPosition Product Directory API.
  *Must be used first* to enable all 
 other API functions (you will get "unauthorized" response if you don't). 
 
  input param | meaning
 ------------ | -------------
 tagId | the tag Id e.g. buzcart-T001
-username | user name supplied by intraposition
-password | password supplied by intraposition
+username | user name supplied by intraPosition
+password | password supplied by intraPosition
 cb  | a BuzCartCallback<<PdtUserRegisterResponse>> function
 
 **PdtUserRegisterResponse** is a class representing a parsed registration response. 
