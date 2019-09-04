@@ -9,7 +9,7 @@ void init(Context context, String baseUrl)
 ***Description:*** Intializes the sdk. 
 ## Response Objects
 
-*BaseResponse
+*BaseResponse*
 
 
 ## Picking API functions
