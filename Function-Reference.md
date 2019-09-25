@@ -265,7 +265,7 @@ cb  | a BuzCartCallbac<<PdtProductUpdateResponse>> function
 
 **Additional Events**
 
-The SDK supplies an onAzimuthChange event with an direction angle every time a drastic change in direction is made. The event angle is one of the four directions 0, 90 180 or 270. To use this event to rotate the map one has to implement a CompassEventListener in the Activity / Fragment and implement the folowing code:
+The SDK supplies an onAzimuthChange event with an direction angle every time a drastic change in direction is made. The event angle is one of the four directions 0, 90 180 or 270. To use this event to rotate the map one has to implement a CompassEventListener in the Activity / Fragment using the folowing code:
 
 ```java
     @Override
