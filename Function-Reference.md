@@ -123,7 +123,7 @@ input param | meaning
 ------------ | -------------
 cb | a callback function returning a BaseResponse object
 ```java
-void updateTriggers(Triggers triggers, final BuzCartCallback<BaseResponse> cb)
+void updateTriggers(JsonObject triggers, final BuzCartCallback<BaseResponse> cb)
 ```
 **Description:** Buzcart services support location-based messages. Such a message, presented to the user by the shopper/picker app, is presented when a specific condition is met by the user, where the condition is location-based. For instance, when the shopper gets within 6ft from a specific point in the store, a specific promotion is presented. Alternatively, when the user (shopper) gets within 10-ft from a specific product, a promotion for this product is presented.
 The system allows to set such “triggers” per shopper, within a given shopping journey.
