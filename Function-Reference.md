@@ -263,8 +263,19 @@ cb  | a BuzCartCallbac<<PdtProductUpdateResponse>> function
 
    message (String) 
 
+**Additional Events**
 
-  
+The SDK supplies an onAzimuthChange event with an direction angle every time a drastic change in direction is made. The event angle is one of the four directions 0, 90 180 or 270. To use this event to rotate the map one has to implement a CompassEventListener in the Activity / Fragment and implement the folowing code:
+
+```java
+    @Override
+    public void onAzimuthChange(float direction) {
+        if (myWebView != null) {
+            myWebView.evaluateJavascript("javascript: window.dispatchEvent(new CustomEvent('custom-event',{ 'detail': { 'angle':" +
+                    direction + " ,'type': 'rotation' }}))", null);
+        }
+    }
+```  
 
 
 
