@@ -2,11 +2,17 @@
 The BuzCart by IntraPosition SDK contains functions corresponding to two different APIs: the picking API and the Product Directory API.
 It is important to note that in order to use the functions of each api one has to register first, either with 
 register (for Picking API) or registerPdt (for Product Directory API). 
+
+***
+
 # SDK intialization
 ```java
 void init(Context context, String baseUrl)
 ```
 ***Description:*** Intializes the sdk. 
+
+***
+
 ## Data Models
 *TagLocation*
 ```java
@@ -67,6 +73,8 @@ public class SortedProducts {
 }
 ```
 
+***
+
 
 ## Response Objects
 
@@ -93,7 +101,10 @@ public class OrderUpdateResponse extends BaseResponse {
 }
 ```
 
+***
+
 ## Picking API functions
+_**1. register**_
 ```java
 void register(String tagId, 
               String userName, 
@@ -114,50 +125,9 @@ password | password supplied by intraPosition
 apiid  | supplied by intraPosition
 cb  | a callback function returning UserRegisterResponse object 
 
-```java
-void unregister(final BuzCartCallback<BaseResponse> cb)
-```
-**Description:** unregisters a user with IntraPosition
- 
-input param | meaning
------------- | -------------
-cb | a callback function returning a BaseResponse object
-```java
-void updateTriggers(JsonObject triggers, final BuzCartCallback<BaseResponse> cb)
-```
-**Description:** Buzcart services support location-based messages. Such a message, presented to the user by the shopper/picker app, is presented when a specific condition is met by the user, where the condition is location-based. For instance, when the shopper gets within 6ft from a specific point in the store, a specific promotion is presented. Alternatively, when the user (shopper) gets within 10-ft from a specific product, a promotion for this product is presented.
-The system allows to set such “triggers” per shopper, within a given shopping journey.
-When a trigger is hit, the server alerts the user application and a promotion can be presented.
+***
 
-input param | meaning
------------- | -------------
-triggers | a Triggers object (see data models)
-cb | a callback function returning a BaseResponse object
-
-```java
-void triggerAck(String triggerId, final BuzCartCallback<BaseResponse> cb)
-```
-**Description:** Acknowledging trigger activation in order to update the time and number of activations as defined in triggers metadata.
-
-input param | meaning
------------- | -------------
-triggerId | String (e.g. "124")
-cb | a callback function returning a BaseResponse object
-
-```java
-void productUpdate(String upc, 
-                   String status,
-                   final BuzCartCallback<OrderUpdateResponse> cb)
-```
-**Description:** updates the product status . 
-Note: On batch picking, in case a product appears in more than one order (e.g. can of coke appears in 2 orders which are batched together), productUpdate should be called only after last item of that product was picked (since Map View will mark this item as "taken").
-
-input param | meaning
------------- | -------------
-upc | String , product upc code
-status | String, product status e.g. "taken" 
-cb | a callback function returning a OrderUpdateResponse object
-
+_**2. Order Update**_
 ```java
 void orderUpdate(List<Product> products, 
                  int orderId,
@@ -173,6 +143,26 @@ products | List<Product> , a list of Product objects
 orderid | int, order serial number 
 cb | a callback function returning a OrderUpdateResponse object
 
+***
+
+_**3. Product Update**_
+```java
+void productUpdate(String upc, 
+                   String status,
+                   final BuzCartCallback<OrderUpdateResponse> cb)
+```
+**Description:** updates the product status . 
+Note: On batch picking, in case a product appears in more than one order (e.g. can of coke appears in 2 orders which are batched together), productUpdate should be called only after last item of that product was picked (since Map View will mark this item as "taken").
+
+input param | meaning
+------------ | -------------
+upc | String , product upc code
+status | String, product status e.g. "taken" 
+cb | a callback function returning a OrderUpdateResponse object
+
+***
+
+_**4. Route Refresh**_
 ```java
 void orderRefresh(final BuzCartCallback<OrderUpdateResponse> cb)
 ```
@@ -182,6 +172,9 @@ input param | meaning
 ------------ | -------------
 cb | a callback function returning a OrderUpdateResponse object
 
+***
+
+_**5. Close Order**_
 ```java
 void orderClose(final BuzCartCallback<BaseResponse> cb)
 ```
@@ -190,6 +183,48 @@ void orderClose(final BuzCartCallback<BaseResponse> cb)
 input param | meaning
 ------------ | -------------
 cb | a callback function returning a BaseResponse object
+
+***
+
+**_6. Update Triggers_**
+```java
+void updateTriggers(JsonObject triggers, final BuzCartCallback<BaseResponse> cb)
+```
+**Description:** Buzcart services support location-based messages. Such a message, presented to the user by the shopper/picker app, is presented when a specific condition is met by the user, where the condition is location-based. For instance, when the shopper gets within 6ft from a specific point in the store, a specific promotion is presented. Alternatively, when the user (shopper) gets within 10-ft from a specific product, a promotion for this product is presented.
+The system allows to set such “triggers” per shopper, within a given shopping journey.
+When a trigger is hit, the server alerts the user application and a promotion can be presented.
+
+input param | meaning
+------------ | -------------
+triggers | a Triggers object (see data models)
+cb | a callback function returning a BaseResponse object
+
+***
+
+_**7. Trigger Ack**_
+```java
+void triggerAck(String triggerId, final BuzCartCallback<BaseResponse> cb)
+```
+**Description:** Acknowledging trigger activation in order to update the time and number of activations as defined in triggers metadata.
+
+input param | meaning
+------------ | -------------
+triggerId | String (e.g. "124")
+cb | a callback function returning a BaseResponse object
+
+***
+
+_**8. Unregister**_
+```java
+void unregister(final BuzCartCallback<BaseResponse> cb)
+```
+**Description:** unregisters a user with IntraPosition
+ 
+input param | meaning
+------------ | -------------
+cb | a callback function returning a BaseResponse object
+
+***
 
 ## Product Directory API functions
 
@@ -208,6 +243,7 @@ public interface BuzCartCallback<T> {
 ```
 **Functions**
 -------------
+**_1. register_**
 ```java
 void registerPdt(String tagId, 
                  String userName, 
@@ -236,6 +272,9 @@ It has the following fields together with getters and setters:
 
    message (String) 
 
+***
+
+**_2. Product Update_**
 ```java
 void pdtUpdateProduct(String productId, 
                       String operationType,
