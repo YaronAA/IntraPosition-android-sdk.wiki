@@ -1,6 +1,5 @@
 # Initialization
 
-### step 1.
 BuzCartSdk is a singleton that needs to be initialized once.<br>
 Init the sdk once when you start your activity (for example in the onCreate function) like this;
 
@@ -10,7 +9,13 @@ Init the sdk once when you start your activity (for example in the onCreate func
 
 as url use the url supplied by Intraposition.
 
-### step 2.
+# Function Reference
+The BuzCart by IntraPosition SDK contains functions corresponding to two different APIs: the picking API and the Product Directory API.
+It is important to note that in order to use the functions of each api one has to register first, either with 
+register (for Picking API) or registerPdt (for Product Directory API). 
 
-Depending on the API you should first register with the appropriate register function before <br> you 
-can use the rest of the functions.
+
+***
+1. [BuzCart Picking](https://github.com/YaronAA/IntraPosition-android-sdk/wiki/Picking-API)    
+2. [BuzCart Product Directory](https://github.com/YaronAA/IntraPosition-android-sdk/wiki/Products-Directory-API) 
+
